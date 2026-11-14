@@ -1,0 +1,104 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Diagrama de Clases - Biblioteca Academica" id="TpggWUdCt798WNyU_VDj">
+    <mxGraphModel dx="1064" dy="705" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="sxQ1wcKgqX-H9nSAQXkS-49" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontStyle=1;fontColor=#0F172A;" value="Diagrama de Clases UML - Sistema de Gestión de Biblioteca Académica" vertex="1">
+          <mxGeometry height="40" width="1520" x="446.0985828077937" y="121.02409638554218" as="geometry" />
+        </mxCell>
+        <mxCell id="sxQ1wcKgqX-H9nSAQXkS-50" parent="1" style="swipeable=0;html=1;fillColor=#F8FAFC;strokeColor=#475569;fontColor=#0F172A;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;fontStyle=0;fontSize=12;fontFamily=Courier New;whiteSpace=wrap;" value="App&#xa;--&#xa;- adminPrincipal : Administrador&#xa;- listaLibros : List&lt;Libro&gt;&#xa;- listaUsuarios : List&lt;Usuario&gt;&#xa;--&#xa;+ main(args : String[]) : void&#xa;+ iniciarSistema() : void&#xa;+ desplegarMenuPrincipal() : void" vertex="1">
+          <mxGeometry height="150" width="260" x="446.0985828077937" y="181.02409638554218" as="geometry" />
+        </mxCell>
+        <mxCell id="sxQ1wcKgqX-H9nSAQXkS-51" parent="1" style="swipeable=0;html=1;fillColor=#F8FAFC;strokeColor=#475569;fontColor=#0F172A;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;fontStyle=0;fontSize=12;fontFamily=Courier New;whiteSpace=wrap;" value="IOUtils&#xa;--&#xa;- scanner : Scanner {static}&#xa;--&#xa;+ readString(prompt : String) : String {static}&#xa;+ readInt(prompt : String) : int {static}&#xa;+ printHeader(title : String) : void {static}&#xa;+ showMenu() : int {static}" vertex="1">
+          <mxGeometry height="170" width="310" x="746.0985828077937" y="181.02409638554218" as="geometry" />
+        </mxCell>
+        <mxCell id="sxQ1wcKgqX-H9nSAQXkS-52" parent="1" style="swipeable=0;html=1;fillColor=#F8FAFC;strokeColor=#475569;fontColor=#0F172A;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;fontStyle=0;fontSize=12;fontFamily=Courier New;whiteSpace=wrap;" value="Administrador&lt;br&gt;--&lt;br&gt;- idAdmin : String&lt;br&gt;- nombre : String&lt;br&gt;- correo : String&lt;br&gt;- nivelAcceso : String&lt;div&gt;&lt;div&gt;&lt;span&gt;- telefono : String&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;- fechaRegistro : Date&lt;/span&gt;&lt;/div&gt;--&lt;br&gt;+ Administrador(id, nombre, correo, nivel)&lt;br&gt;+ registrarLibro(libro : Libro) : void&lt;br&gt;+ registrarUsuario(usuario : Usuario) : void&lt;br&gt;+ aplicarPenalizacion(p : Penalizacion) : void&lt;br&gt;+ getIdAdmin() : String&lt;/div&gt;" vertex="1">
+          <mxGeometry height="273" width="290" x="446.1" y="391.02" as="geometry" />
+        </mxCell>
+        <mxCell id="sxQ1wcKgqX-H9nSAQXkS-53" parent="1" style="swipeable=0;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;fontStyle=0;fontSize=12;fontFamily=Courier New;whiteSpace=wrap;" value="Libro&lt;br&gt;--&lt;br&gt;- isbn : String&lt;br&gt;- titulo : String&lt;br&gt;- anioPublicacion : int&lt;br&gt;- disponible : boolean&lt;br&gt;- autor : Autor&lt;br&gt;- editorial : Editorial&lt;br&gt;- categoria : Categoria&lt;div&gt;&lt;div&gt;&lt;span&gt;- numeroPaginas : int&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;- ubicacion : String&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;- ejemplaresDisponibles : int&lt;/span&gt;&lt;/div&gt;--&lt;br&gt;+ Libro(isbn, titulo, anio, autor, ed, cat)&lt;br&gt;+ prestar() : boolean&lt;br&gt;+ devolver() : void&lt;br&gt;+ isDisponible() : boolean&lt;br&gt;+ getTitulo() : String&lt;/div&gt;" vertex="1">
+          <mxGeometry height="288.98" width="310" x="826.1" y="391.02" as="geometry" />
+        </mxCell>
+        <mxCell id="sxQ1wcKgqX-H9nSAQXkS-54" parent="1" style="swipeable=0;html=1;fillColor=#F8FAFC;strokeColor=#475569;fontColor=#0F172A;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;fontStyle=0;fontSize=12;fontFamily=Courier New;whiteSpace=wrap;" value="Autor&#xa;--&#xa;- idAutor : String&#xa;- nombre : String&#xa;- nacionalidad : String&#xa;--&#xa;+ Autor(id, nombre, nac)&#xa;+ getNombre() : String" vertex="1">
+          <mxGeometry height="130" width="220" x="1216.0985828077937" y="370.0040963855422" as="geometry" />
+        </mxCell>
+        <mxCell id="sxQ1wcKgqX-H9nSAQXkS-55" parent="1" style="swipeable=0;html=1;fillColor=#F8FAFC;strokeColor=#475569;fontColor=#0F172A;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;fontStyle=0;fontSize=12;fontFamily=Courier New;whiteSpace=wrap;" value="Editorial&lt;br&gt;--&lt;br&gt;- idEditorial : String&lt;br&gt;- nombre : String&lt;br&gt;- pais : String&lt;div&gt;&lt;div&gt;&lt;span&gt;- sitioWeb : String&lt;/span&gt;&lt;/div&gt;--&lt;br&gt;+ Editorial(id, nombre, pais)&lt;br&gt;+ getNombre() : String&lt;/div&gt;" vertex="1">
+          <mxGeometry height="150" width="220" x="1216.0985828077937" y="514.0240963855422" as="geometry" />
+        </mxCell>
+        <mxCell id="sxQ1wcKgqX-H9nSAQXkS-56" parent="1" style="swipeable=0;html=1;fillColor=#F8FAFC;strokeColor=#475569;fontColor=#0F172A;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;fontStyle=0;fontSize=12;fontFamily=Courier New;whiteSpace=wrap;" value="Categoria&#xa;--&#xa;- idCategoria : String&#xa;- nombre : String&#xa;- descripcion : String&#xa;--&#xa;+ Categoria(id, nombre, desc)&#xa;+ getNombre() : String" vertex="1">
+          <mxGeometry height="150" width="220" x="1216.0985828077937" y="696.0240963855422" as="geometry" />
+        </mxCell>
+        <mxCell id="sxQ1wcKgqX-H9nSAQXkS-57" parent="1" style="swipeable=0;html=1;fillColor=#F8FAFC;strokeColor=#475569;fontColor=#0F172A;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;fontStyle=0;fontSize=12;fontFamily=Courier New;whiteSpace=wrap;" value="Usuario&lt;br&gt;--&lt;br&gt;- idUsuario : String&lt;br&gt;- nombre : String&lt;br&gt;- correo : String&lt;br&gt;- tipoUsuario : String&lt;br&gt;- estado : String&lt;div&gt;&lt;div&gt;&lt;span&gt;- telefono : String&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;- direccion :String&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;- fechaRegistro : Date&lt;/span&gt;&lt;/div&gt;--&lt;br&gt;+ Usuario(id, nombre, correo, tipo)&lt;br&gt;+ solicitarPrestamo(libro: Libro) : Prestamo&lt;br&gt;+ consultarHistorial() : List&lt;br&gt;+ getEstado() : String&lt;/div&gt;" vertex="1">
+          <mxGeometry height="238.98" width="320" x="430" y="683" as="geometry" />
+        </mxCell>
+        <mxCell id="sxQ1wcKgqX-H9nSAQXkS-58" parent="1" style="swipeable=0;html=1;fillColor=#F8FAFC;strokeColor=#475569;fontColor=#0F172A;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;fontStyle=0;fontSize=12;fontFamily=Courier New;whiteSpace=wrap;" value="Prestamo&lt;br&gt;--&lt;br&gt;- idPrestamo : String&lt;br&gt;- fechaInicio : Date&lt;br&gt;- fechaDevolucionEsperada : Date&lt;br&gt;- estado : String&lt;br&gt;- usuario : Usuario&lt;br&gt;- libro : Libro&lt;div&gt;&lt;div&gt;&lt;span&gt;- montoPendiente : double&lt;/span&gt;&lt;/div&gt;--&lt;br&gt;+ Prestamo(id, fInicio, fEsperada, u, l)&lt;br&gt;+ registrarDevolucion() : Devolucion&lt;br&gt;+ esVencido() : boolean&lt;br&gt;+ getIdPrestamo() : String&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;span&gt;+*calcularMontoPendiente() : double&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;+ getMontoPendiente() :double&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="238.98" width="310" x="826.1" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="sxQ1wcKgqX-H9nSAQXkS-59" parent="1" style="swipeable=0;html=1;fillColor=#F8FAFC;strokeColor=#475569;fontColor=#0F172A;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;fontStyle=0;fontSize=12;fontFamily=Courier New;whiteSpace=wrap;" value="Devolucion&lt;br&gt;--&lt;br&gt;- idDevolucion : String&lt;br&gt;- fechaEntrega : Date&lt;br&gt;- diasRetraso : int&lt;br&gt;- prestamo : Prestamo&lt;div&gt;&lt;div&gt;&lt;span&gt;- observacion : String&lt;/span&gt;&lt;/div&gt;--&lt;br&gt;+ Devolucion(id, fEntrega, prestamo)&lt;br&gt;+ calcularDiasRetraso() : int&lt;br&gt;+ requierePenalizacion() : boolean&lt;/div&gt;" vertex="1">
+          <mxGeometry height="170" width="310" x="826.1" y="970" as="geometry" />
+        </mxCell>
+        <mxCell id="sxQ1wcKgqX-H9nSAQXkS-60" parent="1" style="swipeable=0;html=1;fillColor=#FEF2F2;strokeColor=#EF4444;fontColor=#0F172A;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;fontStyle=0;fontSize=12;fontFamily=Courier New;whiteSpace=wrap;" value="Penalizacion&lt;br&gt;--&lt;br&gt;- idPenalizacion : String&lt;br&gt;- monto : double&lt;br&gt;- motivo : String&lt;br&gt;- pagada : boolean&lt;br&gt;- usuario : Usuario&lt;div&gt;&lt;div&gt;&lt;span&gt;- fechaPenalizacion : Date&lt;/span&gt;&lt;/div&gt;--&lt;br&gt;+ Penalizacion(id, monto, motivo, u)&lt;br&gt;+ pagar() : void&lt;br&gt;+ isPagada() : boolean&lt;br&gt;+ getMonto() : double&lt;/div&gt;" vertex="1">
+          <mxGeometry height="200" width="290" x="430" y="940" as="geometry" />
+        </mxCell>
+        <mxCell id="sxQ1wcKgqX-H9nSAQXkS-61" parent="1" style="swipeable=0;html=1;fillColor=#F8FAFC;strokeColor=#475569;fontColor=#0F172A;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;fontStyle=0;fontSize=12;fontFamily=Courier New;whiteSpace=wrap;" value="Reporte&lt;br&gt;--&lt;br&gt;- idReporte : String&lt;br&gt;- fechaGeneracion : Date&lt;br&gt;- tipoReporte : String&lt;div&gt;&lt;div&gt;&lt;span&gt;- generadoPor : Administrador&lt;/span&gt;&lt;/div&gt;--&lt;br&gt;+ Reporte(id, tipo)&lt;br&gt;+ generarLibrosMasPrestados(p: List) : void&lt;br&gt;+ generarEstadisticasPorEditorial(l: List) : void&lt;/div&gt;" vertex="1">
+          <mxGeometry height="170" width="370" x="1106.1" y="181.02" as="geometry" />
+        </mxCell>
+        <mxCell id="sxQ1wcKgqX-H9nSAQXkS-62" edge="1" parent="1" source="sxQ1wcKgqX-H9nSAQXkS-50" style="endArrow=open;endSize=12;html=1;strokeColor=#64748B;fontColor=#64748B;fontSize=11;exitX=0.25;exitY=1;entryX=0.25;entryY=0;" target="sxQ1wcKgqX-H9nSAQXkS-52" value="1">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sxQ1wcKgqX-H9nSAQXkS-63" edge="1" parent="1" source="sxQ1wcKgqX-H9nSAQXkS-50" style="endArrow=open;endSize=12;html=1;strokeColor=#64748B;fontColor=#64748B;fontSize=11;exitX=0.75;exitY=1;entryX=0.25;entryY=0;" target="sxQ1wcKgqX-H9nSAQXkS-53" value="1..*">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sxQ1wcKgqX-H9nSAQXkS-64" edge="1" parent="1" source="sxQ1wcKgqX-H9nSAQXkS-52" style="endArrow=open;endSize=12;html=1;strokeColor=#64748B;fontColor=#64748B;fontSize=11;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="sxQ1wcKgqX-H9nSAQXkS-53" value="gestiona">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sxQ1wcKgqX-H9nSAQXkS-65" edge="1" parent="1" source="sxQ1wcKgqX-H9nSAQXkS-53" style="endArrow=open;endSize=12;html=1;strokeColor=#64748B;fontColor=#64748B;fontSize=11;exitX=1;exitY=0.15;entryX=0;entryY=0.5;" target="sxQ1wcKgqX-H9nSAQXkS-54" value="1">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sxQ1wcKgqX-H9nSAQXkS-66" edge="1" parent="1" source="sxQ1wcKgqX-H9nSAQXkS-53" style="endArrow=open;endSize=12;html=1;strokeColor=#64748B;fontColor=#64748B;fontSize=11;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="sxQ1wcKgqX-H9nSAQXkS-55" value="1">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sxQ1wcKgqX-H9nSAQXkS-67" edge="1" parent="1" source="sxQ1wcKgqX-H9nSAQXkS-53" style="endArrow=open;endSize=12;html=1;strokeColor=#64748B;fontColor=#64748B;fontSize=11;exitX=1;exitY=0.85;entryX=0;entryY=0.5;" target="sxQ1wcKgqX-H9nSAQXkS-56" value="1">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sxQ1wcKgqX-H9nSAQXkS-68" edge="1" parent="1" source="sxQ1wcKgqX-H9nSAQXkS-57" style="endArrow=open;endSize=12;html=1;strokeColor=#64748B;fontColor=#64748B;fontSize=11;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="sxQ1wcKgqX-H9nSAQXkS-58" value="1..*">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sxQ1wcKgqX-H9nSAQXkS-69" edge="1" parent="1" source="sxQ1wcKgqX-H9nSAQXkS-53" style="endArrow=open;endSize=12;html=1;strokeColor=#64748B;fontColor=#64748B;fontSize=11;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="sxQ1wcKgqX-H9nSAQXkS-58" value="1">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sxQ1wcKgqX-H9nSAQXkS-70" edge="1" parent="1" source="sxQ1wcKgqX-H9nSAQXkS-58" style="endArrow=open;endSize=12;html=1;strokeColor=#64748B;fontColor=#64748B;fontSize=11;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="sxQ1wcKgqX-H9nSAQXkS-59" value="0..1">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sxQ1wcKgqX-H9nSAQXkS-71" edge="1" parent="1" source="sxQ1wcKgqX-H9nSAQXkS-59" style="endArrow=open;endSize=12;html=1;strokeColor=#64748B;fontColor=#64748B;fontSize=11;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="sxQ1wcKgqX-H9nSAQXkS-60" value="genera (0..1)">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sxQ1wcKgqX-H9nSAQXkS-72" edge="1" parent="1" source="sxQ1wcKgqX-H9nSAQXkS-57" style="endArrow=open;endSize=12;html=1;strokeColor=#64748B;fontColor=#64748B;fontSize=11;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="sxQ1wcKgqX-H9nSAQXkS-60" value="0..*">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
