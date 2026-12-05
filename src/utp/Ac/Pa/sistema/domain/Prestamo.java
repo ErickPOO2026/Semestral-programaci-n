@@ -1,5 +1,6 @@
 package utp.Ac.Pa.sistema.domain;
 
+import java.text.SimpleDateFormat;
 import java.util.Date;
 
 public class Prestamo {
@@ -7,13 +8,13 @@ public class Prestamo {
     public static final double TARIFA_DIARIA_RETRASO = 1.50;
     private static final long MS_POR_DIA = 1000L * 60 * 60 * 24;
 
-    private String idPrestamo;
-    private Date fechaInicio;
-    private Date fechaDevolucionEsperada;
+    private final String idPrestamo;
+    private final Date fechaInicio;
+    private final Date fechaDevolucionEsperada;
     private String estado;
     private double montoPendiente;
-    private Usuario usuario;
-    private Libro libro;
+    private final Usuario usuario;
+    private final Libro libro;
 
     public Prestamo(String idPrestamo, Date fechaInicio, Date fechaDevolucionEsperada, Usuario usuario, Libro libro) {
         this.idPrestamo = idPrestamo;
@@ -71,4 +72,11 @@ public class Prestamo {
     public String getEstado() { return estado; }
     public Usuario getUsuario() { return usuario; }
     public Libro getLibro() { return libro; }
+
+    @Override
+    public String toString() {
+        SimpleDateFormat f = new SimpleDateFormat("dd/MM/yyyy");
+        return idPrestamo + " - " + libro.getTitulo() + " - " + usuario.getNombre()
+                + " (vence: " + f.format(fechaDevolucionEsperada) + ", " + estado + ")";
+    }
 }

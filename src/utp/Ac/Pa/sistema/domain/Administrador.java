@@ -1,14 +1,15 @@
 package utp.Ac.Pa.sistema.domain;
 
+import java.text.SimpleDateFormat;
 import java.util.Date;
 
 public class Administrador {
-    private String idAdmin;
-    private String nombre;
-    private String correo;
-    private String telefono;
-    private String nivelAcceso;
-    private Date fechaRegistro;
+    private final String idAdmin;
+    private final String nombre;
+    private final String correo;
+    private final String telefono;
+    private final String nivelAcceso;
+    private final Date fechaRegistro;
 
     public Administrador(String idAdmin, String nombre, String correo, String telefono, String nivelAcceso) {
         this.idAdmin = idAdmin;
@@ -33,6 +34,14 @@ public class Administrador {
 
     public String getIdAdmin() { return idAdmin; }
     public String getNombre() { return nombre; }
+    public String getCorreo() { return correo; }
     public String getTelefono() { return telefono; }
+    public String getNivelAcceso() { return nivelAcceso; }
     public Date getFechaRegistro() { return fechaRegistro; }
+
+    @Override
+    public String toString() {
+        String fecha = new SimpleDateFormat("dd/MM/yyyy HH:mm").format(fechaRegistro);
+        return idAdmin + " - " + nombre + " (" + nivelAcceso + ") registrado el " + fecha;
+    }
 }

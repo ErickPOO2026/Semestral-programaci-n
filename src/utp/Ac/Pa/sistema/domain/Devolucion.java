@@ -3,11 +3,11 @@ package utp.Ac.Pa.sistema.domain;
 import java.util.Date;
 
 public class Devolucion {
-    private String idDevolucion;
-    private Date fechaEntrega;
-    private int diasRetraso;
+    private final String idDevolucion;
+    private final Date fechaEntrega;
+    private final int diasRetraso;
     private String observacion;
-    private Prestamo prestamo;
+    private final Prestamo prestamo;
 
     public Devolucion(String idDevolucion, Date fechaEntrega, Prestamo prestamo) {
         this(idDevolucion, fechaEntrega, prestamo, "Sin observaciones");
@@ -33,6 +33,13 @@ public class Devolucion {
 
     public int getDiasRetraso() { return diasRetraso; }
     public String getIdDevolucion() { return idDevolucion; }
+    public Date getFechaEntrega() { return fechaEntrega; }
+    public Prestamo getPrestamo() { return prestamo; }
     public String getObservacion() { return observacion; }
     public void setObservacion(String observacion) { this.observacion = observacion; }
+
+    @Override
+    public String toString() {
+        return "Devolucion " + idDevolucion + " - retraso: " + diasRetraso + " dia(s)";
+    }
 }

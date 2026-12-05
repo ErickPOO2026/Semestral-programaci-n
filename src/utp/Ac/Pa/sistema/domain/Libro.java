@@ -1,16 +1,16 @@
 package utp.Ac.Pa.sistema.domain;
 
 public class Libro {
-    private String isbn;
-    private String titulo;
-    private int anioPublicacion;
-    private int numeroPaginas;
-    private String ubicacion;
+    private final String isbn;
+    private final String titulo;
+    private final int anioPublicacion;
+    private final int numeroPaginas;
+    private final String ubicacion;
     private int ejemplaresDisponibles;
     private boolean disponible;
-    private Autor autor;
-    private Editorial editorial;
-    private Categoria categoria;
+    private final Autor autor;
+    private final Editorial editorial;
+    private final Categoria categoria;
 
     public Libro(String isbn, String titulo, int anioPublicacion, int numeroPaginas, String ubicacion,
                  int ejemplaresDisponibles, Autor autor, Editorial editorial, Categoria categoria) {
@@ -52,4 +52,10 @@ public class Libro {
     public Autor getAutor() { return autor; }
     public Editorial getEditorial() { return editorial; }
     public Categoria getCategoria() { return categoria; }
+
+    @Override
+    public String toString() {
+        return titulo + " - " + (autor != null ? autor.getNombre() : "Autor desconocido")
+                + " (ISBN: " + isbn + ", disponibles: " + ejemplaresDisponibles + ")";
+    }
 }

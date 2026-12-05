@@ -1,9 +1,9 @@
 package utp.Ac.Pa.sistema.domain;
 
 public class Categoria {
-    private String idCategoria;
-    private String nombre;
-    private String descripcion;
+    private final String idCategoria;
+    private final String nombre;
+    private final String descripcion;
 
     public Categoria(String idCategoria, String nombre, String descripcion) {
         this.idCategoria = idCategoria;
@@ -14,4 +14,9 @@ public class Categoria {
     public String getIdCategoria() { return idCategoria; }
     public String getNombre() { return nombre; }
     public String getDescripcion() { return descripcion; }
+
+    @Override
+    public String toString() {
+        return nombre;
+    }
 }

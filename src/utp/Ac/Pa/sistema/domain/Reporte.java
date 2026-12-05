@@ -5,10 +5,10 @@ import java.util.Date;
 import java.util.List;
 
 public class Reporte {
-    private String idReporte;
-    private Date fechaGeneracion;
-    private String tipoReporte;
-    private Administrador generadoPor;
+    private final String idReporte;
+    private final Date fechaGeneracion;
+    private final String tipoReporte;
+    private final Administrador generadoPor;
 
     public Reporte(String idReporte, String tipoReporte, Administrador generadoPor) {
         this.idReporte = idReporte;
@@ -24,21 +24,31 @@ public class Reporte {
 
     public void generarLibrosMasPrestados(List<Prestamo> prestamos) {
         System.out.println("\n--- REPORTE: LIBROS MAS PRESTADOS ---");
-        System.out.println("Total de préstamos procesados: " + prestamos.size());
+        System.out.println("Total de prestamos procesados: " + prestamos.size());
         for (Prestamo p : prestamos) {
-            System.out.println("• " + p.getLibro().getTitulo() + " (Prestado a: " + p.getUsuario().getNombre() + ")");
+            System.out.println("- " + p.getLibro().getTitulo() + " (Prestado a: " + p.getUsuario().getNombre() + ")");
         }
         imprimirPie();
     }
 
     public void generarEstadisticasPorEditorial(List<Libro> libros) {
         System.out.println("\n--- REPORTE: ESTADISTICAS POR EDITORIAL ---");
-        System.out.println("Total de títulos en acervo: " + libros.size());
+        System.out.println("Total de titulos en acervo: " + libros.size());
         for (Libro l : libros) {
-            System.out.println("• Editorial: " + l.getEditorial().getNombre() + " | Libro: " + l.getTitulo());
+            String editorial = l.getEditorial() != null ? l.getEditorial().getNombre() : "Sin editorial";
+            System.out.println("- Editorial: " + editorial + " | Libro: " + l.getTitulo());
         }
         imprimirPie();
     }
 
     public Administrador getGeneradoPor() { return generadoPor; }
+    public String getIdReporte() { return idReporte; }
+    public String getTipoReporte() { return tipoReporte; }
+    public Date getFechaGeneracion() { return fechaGeneracion; }
+
+    @Override
+    public String toString() {
+        String fecha = new SimpleDateFormat("dd/MM/yyyy HH:mm").format(fechaGeneracion);
+        return idReporte + " - " + tipoReporte + " (" + fecha + ")";
+    }
 }

@@ -1,9 +1,9 @@
 package utp.Ac.Pa.sistema.domain;
 
 public class Autor {
-    private String idAutor;
-    private String nombre;
-    private String nacionalidad;
+    private final String idAutor;
+    private final String nombre;
+    private final String nacionalidad;
 
     public Autor(String idAutor, String nombre, String nacionalidad) {
         this.idAutor = idAutor;
@@ -14,4 +14,9 @@ public class Autor {
     public String getIdAutor() { return idAutor; }
     public String getNombre() { return nombre; }
     public String getNacionalidad() { return nacionalidad; }
+
+    @Override
+    public String toString() {
+        return nombre + " (" + nacionalidad + ")";
+    }
 }
